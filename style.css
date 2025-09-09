@@ -1,0 +1,26 @@
+h1{
+    color: blue;
+    text-align: center;
+}
+* {
+    text-align: center;
+}
+h1, h2, p, ul {
+    text-align: center;
+}
+h1, h2, p, ul, table {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: auto; /* ajusta a largura para o conteúdo */
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 8px 12px;
+    text-align: center; /* centraliza texto dentro das células */
+}
